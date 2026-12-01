@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://github.com/oferchen/rsync/stargazers">
-    <img src="https://img.shields.io/github/stars/oferchen/rsync?style=for-the-badge&logo=rust&label=oc--rsync%20Stars&color=f0883e" alt="oc-rsync Stars" />
+    <img src="https://img.shields.io/github/stars/oferchen/rsync?style=for-the-badge&logo=rust&label=oc-rsync%20Stars&color=f0883e" alt="oc-rsync Stars" />
   </a>
   <a href="https://github.com/oferchen/rsync/releases">
     <img src="https://img.shields.io/github/v/release/oferchen/rsync?include_prereleases&style=for-the-badge&logo=github&label=Latest%20Release&color=3fb950" alt="Latest Release" />
