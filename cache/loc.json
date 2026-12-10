@@ -9,6 +9,11 @@
     "deleted": 0,
     "oid": "936b552830b05d2c22c39bb923db7ace955eeb94"
   },
+  "oferchen/ed25519-cert-tool": {
+    "added": 7600,
+    "deleted": 1017,
+    "oid": "15e94ef1b1594880c3c53e5b80add95475288b22"
+  },
   "oferchen/frr_socket": {
     "added": 969,
     "deleted": 2,
@@ -37,7 +42,7 @@
   "oferchen/oferchen": {
     "added": 9239,
     "deleted": 4666,
-    "oid": "3d50c8f21a8b4596620497cddde9c8377456933e"
+    "oid": "cf3ad44746a51fb9dd5b180adf003473bf118784"
   },
   "oferchen/pollard-rho-mc": {
     "added": 5696,
@@ -45,9 +50,9 @@
     "oid": "702658bd03aa6d8443b384c3f142acc07d1c171d"
   },
   "oferchen/rsync": {
-    "added": 1667461,
-    "deleted": 514906,
-    "oid": "c229a96e0039a0e6a69e3896f83afd21ab2ca7f6"
+    "added": 1670395,
+    "deleted": 515345,
+    "oid": "d51cbc7c3b105e4d2af6d788ca0a446eb6b23bd1"
   },
   "oferchen/snippets": {
     "added": 817,
