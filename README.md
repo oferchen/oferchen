@@ -18,9 +18,6 @@
 
 <!-- Live Ranking, Velocity & Ecosystem Badges -->
 <p align="center">
-  <a href="https://user-badge.committers.top/israel/oferchen">
-    <img src="https://user-badge.committers.top/israel/oferchen.svg" alt="Committers.top Israel Ranking" />
-  </a>
 </p>
 
 <p align="center">
