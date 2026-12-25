@@ -42,7 +42,7 @@
   "oferchen/oferchen": {
     "added": 9239,
     "deleted": 4666,
-    "oid": "1757844bf910abe7bab6186530ba12b0d39076ee"
+    "oid": "78658e66bdda43ea53d44154d3df8b90e1979aa1"
   },
   "oferchen/pollard-rho-mc": {
     "added": 5696,
@@ -50,9 +50,9 @@
     "oid": "702658bd03aa6d8443b384c3f142acc07d1c171d"
   },
   "oferchen/rsync": {
-    "added": 1688755,
-    "deleted": 517691,
-    "oid": "fbb854d7fd053b506f56732c16061aa5693e707c"
+    "added": 1711728,
+    "deleted": 521320,
+    "oid": "e47502785c4fca7b9c33bfbba768e556563be7bb"
   },
   "oferchen/snippets": {
     "added": 817,
